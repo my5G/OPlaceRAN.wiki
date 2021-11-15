@@ -53,7 +53,7 @@ mv kustomize /usr/bin/
 make install && make deploy
 ```
 
-### Deploy an essential chain (CU, DU, and RU)
+## Deploy an essential chain (CU, DU, and RU)
 
 - First, get de IP from the core pod:
 
@@ -69,6 +69,7 @@ kubectl get pods -o wide
 kubectl apply -f k8s-operator/config/samples/ran_v1alpha1_randeployer.yaml
 ```
 
+## Deploy customized topologies
 ### Now label RAN nodes.
 
 Running more complex topologies:

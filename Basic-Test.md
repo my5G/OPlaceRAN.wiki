@@ -1,4 +1,3 @@
-# Basic Test
 ## Access anyone RU pod:
 ```sh
 kubectl exec -it <RU_pod_name> bash

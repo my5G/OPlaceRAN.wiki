@@ -1,6 +1,6 @@
 Welcome to the OPlaceRAN wiki!
 
-OPlaceRAN Architecture
+[OPlaceRAN Architecture](OPlaceRAN/wiki/OPlaceRAN-Architecture)
 
 Prerequisites
 

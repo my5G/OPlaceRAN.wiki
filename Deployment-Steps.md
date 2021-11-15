@@ -1,5 +1,3 @@
-# Deployment Steps
-
 ## Prerequisites
 
 - Mongo version 3.6.8;

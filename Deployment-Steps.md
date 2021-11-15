@@ -1,5 +1,13 @@
 # Deployment Steps
 
+## Prerequisites
+
+- Mongo version 3.6.8;
+- Kubernetes Cluster version between 1.16 and 1.21;
+- Kuberbetes SO Nodes:
+-- Debian Running Real Time Kernel;
+-- Ubuntu (Recomended) Running Low Latency Kernel;
+
 ## Setup core
 
 - First install mongo version 3.6.8 to run core database in one place acessible by cluster:
